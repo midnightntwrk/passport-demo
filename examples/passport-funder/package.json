@@ -26,7 +26,7 @@
     "@midnight-ntwrk/wallet-sdk-shielded": "3.0.0",
     "@midnight-ntwrk/wallet-sdk-unshielded-wallet": "3.0.0",
     "rxjs": "^7.8.2",
-    "ws": "^8.19.0"
+    "ws": "^8.23.0"
   },
   "//compact-runtime": [
     "0.16.0 is what the ledger-8 Midnames build this service bundles demands:",
